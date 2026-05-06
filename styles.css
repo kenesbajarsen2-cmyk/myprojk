@@ -1,0 +1,50 @@
+/* Цвета и выравнивание заголовков */
+h1 {
+    color: green;
+    text-align: right;
+}
+
+h2 {
+    color: blue;
+    text-align: center;
+}
+
+h3 {
+    color: red;
+}
+
+/* Общие стили для таблиц */
+table {
+    width: 500px;
+} 
+
+th {
+    text-align: left;
+    font-weight: normal; /* Для задания с последней таблицей */
+}
+
+td {
+    text-align: center;
+}
+
+/* Стили для абзацев */
+p {
+    text-align: justify;
+    width: 300px;
+}
+
+/* СПЕЦИАЛЬНЫЕ СТИЛИ ДЛЯ КЛАССА zzz (последняя таблица) */
+.zzz {
+    width: 500px;
+    height: 300px; /* Высота по заданию */
+}
+
+.zzz td {
+    font-weight: bold; /* Ячейки жирные */
+    text-align: center;
+}
+
+.zzz th {
+    font-weight: normal; /* Заголовки нежирные */
+    text-align: left;
+}
